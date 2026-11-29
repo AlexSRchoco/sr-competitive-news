@@ -1,6 +1,31 @@
 {
   "days": [
     {
+      "date": "2026-11-29",
+      "changes": [
+        "✨ iiko: новая фича — WhatsApp / SMS",
+        "✨ r_keeper (UCS): новая фича — AI / ML",
+        "🔌 r_keeper (UCS): новая интеграция — r_keeper",
+        "🔌 r_keeper (UCS): новая интеграция — r-keeper",
+        "📣 r_keeper (UCS): изменился заголовок страницы",
+        "💰 Poster POS: новая цена «15 660 ₸/мес»",
+        "💰 Poster POS: новая цена «21 060 ₸/мес»",
+        "💰 Poster POS: новая цена «187 920 ₸»",
+        "💰 Poster POS: новая цена «252 720 ₸»",
+        "✨ Poster POS: новая фича — POS / Касса",
+        "✨ Poster POS: новая фича — Учёт / ERP",
+        "✨ Poster POS: новая фича — Аналитика / Dashboard",
+        "✨ Poster POS: новая фича — QR-меню",
+        "✨ Poster POS: новая фича — Лояльность / CRM",
+        "✨ Poster POS: новая фича — QR-оплата",
+        "✨ Poster POS: новая фича — Своё приложение",
+        "🔌 Poster POS: новая интеграция — Poster",
+        "🔌 Poster POS: новая интеграция — Kaspi",
+        "🔌 Poster POS: новая интеграция — Halyk",
+        "📣 Poster POS: изменился заголовок страницы"
+      ]
+    },
+    {
       "date": "2026-11-27",
       "changes": [
         "➖ iiko: убрали упоминание — WhatsApp / SMS",
@@ -643,26 +668,6 @@
         "➖ Poster POS: убрали упоминание — Учёт / ERP",
         "➖ Poster POS: убрали упоминание — Аналитика / Dashboard",
         "➖ Poster POS: убрали упоминание — POS / Касса"
-      ]
-    },
-    {
-      "date": "2026-07-25",
-      "changes": [
-        "💰 Poster POS: новая цена «от 8640 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «9 600 ₸»",
-        "💰 Poster POS: новая цена «15 660 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «17 400 ₸»",
-        "💰 Poster POS: новая цена «21 060 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «23 400 ₸»",
-        "💰 Poster POS: новая цена «31 860 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «35 400 ₸»",
-        "✨ Poster POS: новая фича — Учёт / ERP",
-        "✨ Poster POS: новая фича — POS / Касса",
-        "✨ Poster POS: новая фича — Бронирование",
-        "✨ Poster POS: новая фича — Лояльность / CRM",
-        "✨ Poster POS: новая фича — Аналитика / Dashboard",
-        "🔌 Poster POS: новая интеграция — Poster",
-        "➖ Smart Restaurant by Choco: убрали упоминание — AI / ML"
       ]
     }
   ]
