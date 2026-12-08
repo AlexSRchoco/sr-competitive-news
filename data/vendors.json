@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:56:57.158088+00:00",
+  "updated_at": "2026-12-08T15:19:05.267874+00:00",
   "vendor_count": 18,
   "mode": "heuristic-only",
   "vendors": [
@@ -13,7 +13,7 @@
       "social": {
         "instagram": "https://www.instagram.com/qrpay.kz/"
       },
-      "last_checked": "2026-12-07T14:54:50.374265+00:00",
+      "last_checked": "2026-12-08T15:17:43.973659+00:00",
       "fetched_urls": [
         "https://qrpay.kz/"
       ],
@@ -45,7 +45,7 @@
         "instagram": "https://www.instagram.com/starterapp.ru/",
         "telegram": "https://t.me/starter_live"
       },
-      "last_checked": "2026-12-07T14:54:55.435958+00:00",
+      "last_checked": "2026-12-08T15:17:50.102540+00:00",
       "fetched_urls": [
         "https://starterapp.kz/",
         "https://starterapp.kz/pricing"
@@ -70,7 +70,7 @@
         "https://choiceqr.com/us/pricing-choice/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:54:57.748638+00:00",
+      "last_checked": "2026-12-08T15:17:52.571433+00:00",
       "fetched_urls": [
         "https://choiceqr.com/us/"
       ],
@@ -104,7 +104,7 @@
         "https://iiko.splus.kz/prices/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:55:27.765977+00:00",
+      "last_checked": "2026-12-08T15:18:20.292329+00:00",
       "fetched_urls": [
         "https://iiko.ru/",
         "https://pos-systems.kz/"
@@ -138,7 +138,7 @@
         "https://www.rkeeperpro.kz/products"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:55:32.710784+00:00",
+      "last_checked": "2026-12-08T15:18:25.093280+00:00",
       "fetched_urls": [
         "https://r-keeper.kz/"
       ],
@@ -167,7 +167,7 @@
         "https://posterpos.kz/tarify-avtomatizacii/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:55:38.002102+00:00",
+      "last_checked": "2026-12-08T15:18:29.719197+00:00",
       "fetched_urls": [
         "https://posterpos.kz/",
         "https://posterpos.kz/tarify-avtomatizacii/"
@@ -228,7 +228,7 @@
         "https://paloma365.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:55:39.152375+00:00",
+      "last_checked": "2026-12-08T15:18:30.765526+00:00",
       "fetched_urls": [
         "https://paloma365.kz/"
       ],
@@ -272,7 +272,7 @@
         "https://quickresto.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:55:44.700797+00:00",
+      "last_checked": "2026-12-08T15:18:34.680138+00:00",
       "fetched_urls": [
         "https://quickresto.kz/"
       ],
@@ -300,7 +300,7 @@
         "https://www.jowi.club/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:55:44.755269+00:00",
+      "last_checked": "2026-12-08T15:18:34.694797+00:00",
       "fetched_urls": [],
       "snapshot_hash": null,
       "text_excerpt": null,
@@ -322,15 +322,74 @@
         "https://probonus.pro/tarif"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:56:30.858861+00:00",
-      "fetched_urls": [],
-      "snapshot_hash": null,
-      "text_excerpt": null,
+      "last_checked": "2026-12-08T15:18:39.007239+00:00",
+      "fetched_urls": [
+        "https://probonus.pro/",
+        "https://probonus.pro/tarif"
+      ],
+      "snapshot_hash": "500a634a906a33c2",
+      "text_excerpt": "Существующая система лояльности стоит очень дорого, а результата даёт мало?\nНет маркетолога в штате, а коммуницировать с гостями нужно?\nГости приходят один раз и не возвращаются, хотя у вас «всё хорошо»?\nНе знаете, сколько у вас лояльных гостей?\nКонкуренция за гостя?\nНе нужно устанавливать другие приложения\nВиртуальная карта в telegram и MAX - боте\nНе менее 8 механик лояльности — уже в базовом тарифе. Всё что вам потребуется — уже есть\nНе просто карта, а целый личный кабинет: отзывы, акции, промокоды, обратная связь. Бесплатно и без ограничений\nДашборды и аналитика Не просто раздаём скидки и б",
       "extracted": {
-        "tagline": null,
-        "pricing_tiers": [],
-        "features": [],
-        "integrations": [],
+        "tagline": "Существующая система лояльности стоит очень дорого, а результата даёт мало?",
+        "pricing_tiers": [
+          {
+            "price_text": "1 000 рублей в месяц",
+            "value_numeric": 1000,
+            "currency": "RUB",
+            "context": "ые необязательные платежи: Функциональность \"Apple Wallet\": 1 000 рублей в месяц с ресторана. Выпуск сертификата разработчика Apple: 10 000"
+          },
+          {
+            "price_text": "1800 руб",
+            "value_numeric": 1800,
+            "currency": "RUB",
+            "context": "циональная лицензия на использование Apple Wallet / в месяц 1800 руб Каждый последующий ресторан сети Обсудим ваш проект? Мы свяж"
+          },
+          {
+            "price_text": "3600 руб.",
+            "value_numeric": 3600,
+            "currency": "RUB",
+            "context": "руб. Лицензия на квартал - 10 320руб.  Лицензия на месяц - 3600 руб.  *Стоимость лицензии для подключения каждого дополнительного"
+          },
+          {
+            "price_text": "10 000 рублей",
+            "value_numeric": 10000,
+            "currency": "RUB",
+            "context": "в месяц с ресторана. Выпуск сертификата разработчика Apple: 10 000 рублей за один сервер ProBonus в год. Авторизационные смс для перви"
+          },
+          {
+            "price_text": "10 320руб.",
+            "value_numeric": 10320,
+            "currency": "RUB",
+            "context": ". Лицензия на 6 месяцев - 20 400 руб. Лицензия на квартал - 10 320руб.  Лицензия на месяц - 3600 руб.  *Стоимость лицензии для подкл"
+          },
+          {
+            "price_text": "20 400 руб.",
+            "value_numeric": 20400,
+            "currency": "RUB",
+            "context": "ента) Лицензия на год - 36 000 руб. Лицензия на 6 месяцев - 20 400 руб. Лицензия на квартал - 10 320руб.  Лицензия на месяц - 3600 р"
+          },
+          {
+            "price_text": "36 000 руб.",
+            "value_numeric": 36000,
+            "currency": "RUB",
+            "context": "лаке или размещаться у конечного клиента) Лицензия на год - 36 000 руб. Лицензия на 6 месяцев - 20 400 руб. Лицензия на квартал - 10"
+          },
+          {
+            "price_text": "360 000 рублей",
+            "value_numeric": 360000,
+            "currency": "RUB",
+            "context": "рвер и БД размещаются у конечного клиента) Разовый платеж - 360 000 рублей за базовую лицензию. *Стоимость лицензии для подключения каж"
+          }
+        ],
+        "features": [
+          "Лояльность / CRM",
+          "Своё приложение",
+          "Telegram-бот",
+          "Аналитика / Dashboard"
+        ],
+        "integrations": [
+          "r-keeper"
+        ],
         "notable_clients": [],
         "recent_news_or_changes": null
       }
@@ -343,7 +402,7 @@
         "https://maxma.com/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:56:32.304223+00:00",
+      "last_checked": "2026-12-08T15:18:40.598212+00:00",
       "fetched_urls": [
         "https://maxma.com/"
       ],
@@ -376,7 +435,7 @@
         "https://rekassa.kz/ru/sistema-loyalnosti"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:56:33.896550+00:00",
+      "last_checked": "2026-12-08T15:18:42.368895+00:00",
       "fetched_urls": [
         "https://rekassa.kz/ru/sistema-loyalnosti"
       ],
@@ -423,7 +482,7 @@
         "https://guide.kaspi.kz/client/ru/qr/restaurants/q17435"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:56:46.866837+00:00",
+      "last_checked": "2026-12-08T15:18:54.627044+00:00",
       "fetched_urls": [
         "https://guide.kaspi.kz/partner/ru/restaurants",
         "https://guide.kaspi.kz/client/ru/qr/restaurants/q17435"
@@ -452,7 +511,7 @@
         "https://explore.wolt.com/ru/kaz/merchant/business/restaurants"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:56:48.347416+00:00",
+      "last_checked": "2026-12-08T15:18:55.948423+00:00",
       "fetched_urls": [
         "https://explore.wolt.com/ru/kaz/merchant/business/restaurants"
       ],
@@ -477,7 +536,7 @@
         "https://eda.yandex.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:56:50.261538+00:00",
+      "last_checked": "2026-12-08T15:18:58.072144+00:00",
       "fetched_urls": [],
       "snapshot_hash": null,
       "text_excerpt": null,
@@ -500,7 +559,7 @@
       "social": {
         "instagram": "https://www.instagram.com/glovo_kz/"
       },
-      "last_checked": "2026-12-07T14:56:51.358868+00:00",
+      "last_checked": "2026-12-08T15:18:59.170000+00:00",
       "fetched_urls": [
         "https://glovoapp.com/ru/"
       ],
@@ -528,7 +587,7 @@
         "https://isoft-shop.kz/iiko-restaurant"
       ],
       "social": {},
-      "last_checked": "2026-12-07T14:56:55.783295+00:00",
+      "last_checked": "2026-12-08T15:19:04.216706+00:00",
       "fetched_urls": [
         "https://isoft.kz/",
         "https://isoft-shop.kz/iiko-restaurant"
@@ -562,7 +621,7 @@
       "social": {
         "instagram": "https://www.instagram.com/choco.qr/"
       },
-      "last_checked": "2026-12-07T14:56:57.158023+00:00",
+      "last_checked": "2026-12-08T15:19:05.267779+00:00",
       "fetched_urls": [
         "https://digitalbusiness.kz/tag/choco-smart-restaurant/"
       ],

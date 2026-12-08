@@ -1,6 +1,24 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "changes": [
+        "💰 ProBonus (Carbis): новая цена «1 000 рублей в месяц»",
+        "💰 ProBonus (Carbis): новая цена «1800 руб»",
+        "💰 ProBonus (Carbis): новая цена «3600 руб.»",
+        "💰 ProBonus (Carbis): новая цена «10 000 рублей»",
+        "💰 ProBonus (Carbis): новая цена «10 320руб.»",
+        "💰 ProBonus (Carbis): новая цена «20 400 руб.»",
+        "💰 ProBonus (Carbis): новая цена «36 000 руб.»",
+        "💰 ProBonus (Carbis): новая цена «360 000 рублей»",
+        "✨ ProBonus (Carbis): новая фича — Telegram-бот",
+        "✨ ProBonus (Carbis): новая фича — Своё приложение",
+        "✨ ProBonus (Carbis): новая фича — Аналитика / Dashboard",
+        "✨ ProBonus (Carbis): новая фича — Лояльность / CRM",
+        "🔌 ProBonus (Carbis): новая интеграция — r-keeper"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "changes": [
         "❌ ProBonus (Carbis): цена «1 000 рублей в месяц» исчезла со страницы",
@@ -639,28 +657,6 @@
         "➖ re:Kassa: убрали упоминание — Лояльность / CRM",
         "➖ re:Kassa: убрали упоминание — WhatsApp / SMS",
         "➖ re:Kassa: убрали упоминание — POS / Касса"
-      ]
-    },
-    {
-      "date": "2026-07-27",
-      "changes": [
-        "✨ iiko: новая фича — Учёт / ERP",
-        "✨ iiko: новая фича — POS / Касса",
-        "💰 Poster POS: новая цена «от 8640 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «9 600 ₸»",
-        "💰 Poster POS: новая цена «15 660 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «17 400 ₸»",
-        "💰 Poster POS: новая цена «21 060 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «23 400 ₸»",
-        "💰 Poster POS: новая цена «31 860 ₸\nв месяц»",
-        "💰 Poster POS: новая цена «35 400 ₸»",
-        "✨ Poster POS: новая фича — Лояльность / CRM",
-        "✨ Poster POS: новая фича — Аналитика / Dashboard",
-        "✨ Poster POS: новая фича — Учёт / ERP",
-        "✨ Poster POS: новая фича — Бронирование",
-        "✨ Poster POS: новая фича — POS / Касса",
-        "🔌 Poster POS: новая интеграция — Poster",
-        "🔌 ISOFT (KZ): новая интеграция — iiko"
       ]
     }
   ]
