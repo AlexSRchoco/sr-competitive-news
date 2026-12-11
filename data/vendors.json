@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:24:47.630526+00:00",
+  "updated_at": "2026-12-11T20:37:32.851493+00:00",
   "vendor_count": 18,
   "mode": "heuristic-only",
   "vendors": [
@@ -13,7 +13,7 @@
       "social": {
         "instagram": "https://www.instagram.com/qrpay.kz/"
       },
-      "last_checked": "2026-12-10T19:23:30.757280+00:00",
+      "last_checked": "2026-12-11T20:36:39.881544+00:00",
       "fetched_urls": [
         "https://qrpay.kz/"
       ],
@@ -45,7 +45,7 @@
         "instagram": "https://www.instagram.com/starterapp.ru/",
         "telegram": "https://t.me/starter_live"
       },
-      "last_checked": "2026-12-10T19:23:35.147250+00:00",
+      "last_checked": "2026-12-11T20:36:44.631175+00:00",
       "fetched_urls": [
         "https://starterapp.kz/",
         "https://starterapp.kz/pricing"
@@ -70,7 +70,7 @@
         "https://choiceqr.com/us/pricing-choice/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:23:37.425855+00:00",
+      "last_checked": "2026-12-11T20:36:47.854525+00:00",
       "fetched_urls": [
         "https://choiceqr.com/us/"
       ],
@@ -104,18 +104,22 @@
         "https://iiko.splus.kz/prices/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:05.616664+00:00",
+      "last_checked": "2026-12-11T20:36:54.944563+00:00",
       "fetched_urls": [
         "https://iiko.ru/",
-        "https://pos-systems.kz/"
+        "https://pos-systems.kz/",
+        "https://iiko.splus.kz/prices/"
       ],
-      "snapshot_hash": "4ce6e7a023909bd8",
+      "snapshot_hash": "c0a68d0d79a1bc0a",
       "text_excerpt": "Твой персональный ИИ-ассистент в iiko\nВыберите свою iiko\n- Ресторан Идеальный сервис и точный учет: опыт лучших заведений для повышения вашей прибыли \n  - Обслуживание у столов, банкеты и резервы\n  - Управление финансами, складом и персоналом\n  - Собственная доставка\n  - Встроенная система лояльности\n  - Маркировки, ЕГАИС и ЭДО с поставщиками\n  - Встроенный ИИ-ассистент для бизнеса\nот 9 000 р/мес\n- Фастфуд Быстрое обслуживание и много гостей: все современные технологии в вашем заведении \n  - Все для быстрого обслуживания гостей\n  - Управление финансами, складом и персоналом\n  - Собственная дос",
       "extracted": {
         "tagline": "Твой персональный ИИ-ассистент в iiko",
         "pricing_tiers": [],
         "features": [
+          "QR-меню",
           "POS / Касса",
+          "Учёт / ERP",
+          "Лояльность / CRM",
           "Своё приложение",
           "Доставка / Delivery",
           "WhatsApp / SMS",
@@ -138,7 +142,7 @@
         "https://www.rkeeperpro.kz/products"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:11.842047+00:00",
+      "last_checked": "2026-12-11T20:36:59.178779+00:00",
       "fetched_urls": [
         "https://r-keeper.kz/"
       ],
@@ -167,7 +171,7 @@
         "https://posterpos.kz/tarify-avtomatizacii/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:15.612984+00:00",
+      "last_checked": "2026-12-11T20:37:03.090424+00:00",
       "fetched_urls": [
         "https://posterpos.kz/",
         "https://posterpos.kz/tarify-avtomatizacii/"
@@ -228,7 +232,7 @@
         "https://paloma365.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:16.948881+00:00",
+      "last_checked": "2026-12-11T20:37:04.326961+00:00",
       "fetched_urls": [
         "https://paloma365.kz/"
       ],
@@ -272,7 +276,7 @@
         "https://quickresto.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:20.021126+00:00",
+      "last_checked": "2026-12-11T20:37:07.586982+00:00",
       "fetched_urls": [
         "https://quickresto.kz/"
       ],
@@ -300,7 +304,7 @@
         "https://www.jowi.club/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:20.102078+00:00",
+      "last_checked": "2026-12-11T20:37:07.644441+00:00",
       "fetched_urls": [],
       "snapshot_hash": null,
       "text_excerpt": null,
@@ -322,7 +326,7 @@
         "https://probonus.pro/tarif"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:23.990951+00:00",
+      "last_checked": "2026-12-11T20:37:11.612932+00:00",
       "fetched_urls": [
         "https://probonus.pro/",
         "https://probonus.pro/tarif"
@@ -402,7 +406,7 @@
         "https://maxma.com/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:25.423586+00:00",
+      "last_checked": "2026-12-11T20:37:13.192265+00:00",
       "fetched_urls": [
         "https://maxma.com/"
       ],
@@ -435,7 +439,7 @@
         "https://rekassa.kz/ru/sistema-loyalnosti"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:27.028906+00:00",
+      "last_checked": "2026-12-11T20:37:14.963131+00:00",
       "fetched_urls": [
         "https://rekassa.kz/ru/sistema-loyalnosti"
       ],
@@ -482,7 +486,7 @@
         "https://guide.kaspi.kz/client/ru/qr/restaurants/q17435"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:37.280386+00:00",
+      "last_checked": "2026-12-11T20:37:22.079919+00:00",
       "fetched_urls": [
         "https://guide.kaspi.kz/partner/ru/restaurants",
         "https://guide.kaspi.kz/client/ru/qr/restaurants/q17435"
@@ -511,7 +515,7 @@
         "https://explore.wolt.com/ru/kaz/merchant/business/restaurants"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:38.723712+00:00",
+      "last_checked": "2026-12-11T20:37:23.655900+00:00",
       "fetched_urls": [
         "https://explore.wolt.com/ru/kaz/merchant/business/restaurants"
       ],
@@ -536,7 +540,7 @@
         "https://eda.yandex.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:40.702323+00:00",
+      "last_checked": "2026-12-11T20:37:25.693649+00:00",
       "fetched_urls": [],
       "snapshot_hash": null,
       "text_excerpt": null,
@@ -559,7 +563,7 @@
       "social": {
         "instagram": "https://www.instagram.com/glovo_kz/"
       },
-      "last_checked": "2026-12-10T19:24:41.807193+00:00",
+      "last_checked": "2026-12-11T20:37:26.798955+00:00",
       "fetched_urls": [
         "https://glovoapp.com/ru/"
       ],
@@ -587,7 +591,7 @@
         "https://isoft-shop.kz/iiko-restaurant"
       ],
       "social": {},
-      "last_checked": "2026-12-10T19:24:46.400256+00:00",
+      "last_checked": "2026-12-11T20:37:31.613231+00:00",
       "fetched_urls": [
         "https://isoft.kz/",
         "https://isoft-shop.kz/iiko-restaurant"
@@ -621,7 +625,7 @@
       "social": {
         "instagram": "https://www.instagram.com/choco.qr/"
       },
-      "last_checked": "2026-12-10T19:24:47.630446+00:00",
+      "last_checked": "2026-12-11T20:37:32.851398+00:00",
       "fetched_urls": [
         "https://digitalbusiness.kz/tag/choco-smart-restaurant/"
       ],
