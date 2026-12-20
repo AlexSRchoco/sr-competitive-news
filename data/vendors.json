@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:56:33.977415+00:00",
+  "updated_at": "2026-12-20T09:59:51.490609+00:00",
   "vendor_count": 18,
   "mode": "heuristic-only",
   "vendors": [
@@ -13,7 +13,7 @@
       "social": {
         "instagram": "https://www.instagram.com/qrpay.kz/"
       },
-      "last_checked": "2026-12-19T09:55:33.111246+00:00",
+      "last_checked": "2026-12-20T09:59:08.911067+00:00",
       "fetched_urls": [
         "https://qrpay.kz/"
       ],
@@ -45,7 +45,7 @@
         "instagram": "https://www.instagram.com/starterapp.ru/",
         "telegram": "https://t.me/starter_live"
       },
-      "last_checked": "2026-12-19T09:55:38.346801+00:00",
+      "last_checked": "2026-12-20T09:59:12.842942+00:00",
       "fetched_urls": [
         "https://starterapp.kz/",
         "https://starterapp.kz/pricing"
@@ -70,7 +70,7 @@
         "https://choiceqr.com/us/pricing-choice/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:55:41.310956+00:00",
+      "last_checked": "2026-12-20T09:59:15.213985+00:00",
       "fetched_urls": [
         "https://choiceqr.com/us/"
       ],
@@ -104,13 +104,13 @@
         "https://iiko.splus.kz/prices/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:55:51.710140+00:00",
+      "last_checked": "2026-12-20T09:59:19.989439+00:00",
       "fetched_urls": [
         "https://iiko.ru/",
         "https://pos-systems.kz/",
         "https://iiko.splus.kz/prices/"
       ],
-      "snapshot_hash": "1fb537c333acfc02",
+      "snapshot_hash": "7bb9ed03d1bcbcd4",
       "text_excerpt": "Твой персональный ИИ-ассистент в iiko\nВыберите свою iiko\n- Ресторан Идеальный сервис и точный учет: опыт лучших заведений для повышения вашей прибыли \n  - Обслуживание у столов, банкеты и резервы\n  - Управление финансами, складом и персоналом\n  - Собственная доставка\n  - Встроенная система лояльности\n  - Маркировки, ЕГАИС и ЭДО с поставщиками\n  - Встроенный ИИ-ассистент для бизнеса\nот 9 000 р/мес\n- Фастфуд Быстрое обслуживание и много гостей: все современные технологии в вашем заведении \n  - Все для быстрого обслуживания гостей\n  - Управление финансами, складом и персоналом\n  - Собственная дос",
       "extracted": {
         "tagline": "Твой персональный ИИ-ассистент в iiko",
@@ -122,7 +122,6 @@
           "Лояльность / CRM",
           "Своё приложение",
           "Доставка / Delivery",
-          "WhatsApp / SMS",
           "Аналитика / Dashboard",
           "Бронирование"
         ],
@@ -142,22 +141,17 @@
         "https://www.rkeeperpro.kz/products"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:55:56.317204+00:00",
+      "last_checked": "2026-12-20T09:59:22.954476+00:00",
       "fetched_urls": [
         "https://r-keeper.kz/"
       ],
-      "snapshot_hash": "f033f61d3e8756a9",
-      "text_excerpt": "Оставьте заявку прямо сейчас. Наш менеджер перезвонит вам в течении 3 минут.\nТехническая поддержка 24/7\nОставьте заявку прямо сейчас. Наш специалист перезвонит вам в течении 3 минут.\nО нас\nСегодня наша компания является крупным автоматизатором, предлагающая лучшие решения для бизнеса!\nС момента основания, главным направлением деятельности компании, является комплексная автоматизация бизнеса!\nМы являемся прямым партнером компании UCS (г.Москва). UCS — ведущий российский разработчик программно-аппаратных комплексов для автоматизации ресторанов, кинотеатров, гостиниц, развлекательных и спортивно-",
+      "snapshot_hash": "22e3731040ebb020",
+      "text_excerpt": "Пожалуйста, подождите, пока ваш запрос будет проверен…",
       "extracted": {
-        "tagline": "Оставьте заявку прямо сейчас. Наш менеджер перезвонит вам в течении 3 минут.",
+        "tagline": "Пожалуйста, подождите, пока ваш запрос будет проверен…",
         "pricing_tiers": [],
-        "features": [
-          "AI / ML"
-        ],
-        "integrations": [
-          "r_keeper",
-          "r-keeper"
-        ],
+        "features": [],
+        "integrations": [],
         "notable_clients": [],
         "recent_news_or_changes": null
       }
@@ -171,55 +165,18 @@
         "https://posterpos.kz/tarify-avtomatizacii/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:00.178075+00:00",
+      "last_checked": "2026-12-20T09:59:25.839841+00:00",
       "fetched_urls": [
         "https://posterpos.kz/",
         "https://posterpos.kz/tarify-avtomatizacii/"
       ],
-      "snapshot_hash": "cf70632f1a5140c0",
-      "text_excerpt": "Poster POS — программа для общепита: принимайте заказы на кассе, ведите меню и техкарты, учитывайте продукты на складе и контролируйте продажи в одной системе.\nПодскажем, какой тариф и дополнительные подключения подойдут вашему заведению. Консультация бесплатная.\nВыберите свой формат, чтобы посмотреть примеры работы кассы, учёта продуктов и обслуживания гостей. Меню и процессы определяют, какие функции и подключения понадобятся.\nРесторан\n- Столики, заказы официантов и передача блюд на кухню.\nВ Poster касса и управленческий учёт связаны между собой. Сотрудник добавляет блюда в заказ, а после пр",
+      "snapshot_hash": "cf4813b5db958704",
+      "text_excerpt": "Пожалуйста, подождите, пока ваш запрос будет проверен…\n\nПожалуйста, подождите, пока ваш запрос будет проверен…",
       "extracted": {
-        "tagline": "Poster POS — программа для общепита: принимайте заказы на кассе, ведите меню и техкарты, учитывайте продукты на складе и контролируйте продажи в одной системе.",
-        "pricing_tiers": [
-          {
-            "price_text": "15 660 ₸/мес",
-            "value_numeric": 15660,
-            "currency": "KZT",
-            "context": "удование оплачиваются отдельно. Мини Рекомендуем для начала 15 660 ₸/мес. при оплате за год За 12 месяцев — 187 920 ₸ Для небольшого"
-          },
-          {
-            "price_text": "21 060 ₸/мес",
-            "value_numeric": 21060,
-            "currency": "KZT",
-            "context": "w - Включено: Программы лояльности Бизнес Оптимальный выбор 21 060 ₸/мес. при оплате за год За 12 месяцев — 252 720 ₸ Для кафе, рест"
-          },
-          {
-            "price_text": "187 920 ₸",
-            "value_numeric": 187920,
-            "currency": "KZT",
-            "context": "для начала 15 660 ₸/мес. при оплате за год За 12 месяцев — 187 920 ₸ Для небольшого заведения, которому нужны инвентаризация, фин"
-          },
-          {
-            "price_text": "252 720 ₸",
-            "value_numeric": 252720,
-            "currency": "KZT",
-            "context": "льный выбор 21 060 ₸/мес. при оплате за год За 12 месяцев — 252 720 ₸ Для кафе, ресторана или кофейни с акциями, модификаторами и"
-          }
-        ],
-        "features": [
-          "QR-меню",
-          "QR-оплата",
-          "POS / Касса",
-          "Учёт / ERP",
-          "Лояльность / CRM",
-          "Своё приложение",
-          "Аналитика / Dashboard"
-        ],
-        "integrations": [
-          "Poster",
-          "Kaspi",
-          "Halyk"
-        ],
+        "tagline": "Пожалуйста, подождите, пока ваш запрос будет проверен…",
+        "pricing_tiers": [],
+        "features": [],
+        "integrations": [],
         "notable_clients": [],
         "recent_news_or_changes": null
       }
@@ -232,7 +189,7 @@
         "https://paloma365.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:01.563685+00:00",
+      "last_checked": "2026-12-20T09:59:26.947206+00:00",
       "fetched_urls": [
         "https://paloma365.kz/"
       ],
@@ -276,7 +233,7 @@
         "https://quickresto.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:04.933212+00:00",
+      "last_checked": "2026-12-20T09:59:29.411943+00:00",
       "fetched_urls": [
         "https://quickresto.kz/"
       ],
@@ -304,7 +261,7 @@
         "https://www.jowi.club/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:04.981521+00:00",
+      "last_checked": "2026-12-20T09:59:29.422172+00:00",
       "fetched_urls": [],
       "snapshot_hash": null,
       "text_excerpt": null,
@@ -326,7 +283,7 @@
         "https://probonus.pro/tarif"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:09.478369+00:00",
+      "last_checked": "2026-12-20T09:59:32.483188+00:00",
       "fetched_urls": [
         "https://probonus.pro/",
         "https://probonus.pro/tarif"
@@ -406,7 +363,7 @@
         "https://maxma.com/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:11.054196+00:00",
+      "last_checked": "2026-12-20T09:59:33.731754+00:00",
       "fetched_urls": [
         "https://maxma.com/"
       ],
@@ -439,7 +396,7 @@
         "https://rekassa.kz/ru/sistema-loyalnosti"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:12.698310+00:00",
+      "last_checked": "2026-12-20T09:59:35.121876+00:00",
       "fetched_urls": [
         "https://rekassa.kz/ru/sistema-loyalnosti"
       ],
@@ -486,7 +443,7 @@
         "https://guide.kaspi.kz/client/ru/qr/restaurants/q17435"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:23.921751+00:00",
+      "last_checked": "2026-12-20T09:59:42.449699+00:00",
       "fetched_urls": [
         "https://guide.kaspi.kz/partner/ru/restaurants",
         "https://guide.kaspi.kz/client/ru/qr/restaurants/q17435"
@@ -515,7 +472,7 @@
         "https://explore.wolt.com/ru/kaz/merchant/business/restaurants"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:25.558216+00:00",
+      "last_checked": "2026-12-20T09:59:43.626165+00:00",
       "fetched_urls": [
         "https://explore.wolt.com/ru/kaz/merchant/business/restaurants"
       ],
@@ -540,7 +497,7 @@
         "https://eda.yandex.kz/"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:27.582464+00:00",
+      "last_checked": "2026-12-20T09:59:45.186764+00:00",
       "fetched_urls": [],
       "snapshot_hash": null,
       "text_excerpt": null,
@@ -563,15 +520,21 @@
       "social": {
         "instagram": "https://www.instagram.com/glovo_kz/"
       },
-      "last_checked": "2026-12-19T09:56:27.791918+00:00",
-      "fetched_urls": [],
-      "snapshot_hash": null,
-      "text_excerpt": null,
+      "last_checked": "2026-12-20T09:59:46.105531+00:00",
+      "fetched_urls": [
+        "https://glovoapp.com/ru/"
+      ],
+      "snapshot_hash": "8d486401f5d614e9",
+      "text_excerpt": "Доставка еды и многого другого\nПродовольственные товары, магазины, аптеки, что угодно!\nGlovo: Лучшие рестораны и не только\nДоставим все что угодно\nЛучшие рестораны вашего города\nВ нашем приложении — огромный выбор ресторанов. Закажите свою любимую еду или откройте для себя новые рестораны поблизости!\nБыстрая доставка\nСо скоростью молнии! Отправьте посылку или закажите доставку в черте города, и получите желаемое за считанные минуты.\nДоставка продуктов и не только\nВ нашем приложении есть все необходимое, от супермаркетов до небольших магазинов, от аптек до флористических бутиков. Если нужный то",
       "extracted": {
-        "tagline": null,
+        "tagline": "Доставка еды и многого другого",
         "pricing_tiers": [],
-        "features": [],
-        "integrations": [],
+        "features": [
+          "Доставка / Delivery"
+        ],
+        "integrations": [
+          "Glovo"
+        ],
         "notable_clients": [],
         "recent_news_or_changes": null
       }
@@ -585,7 +548,7 @@
         "https://isoft-shop.kz/iiko-restaurant"
       ],
       "social": {},
-      "last_checked": "2026-12-19T09:56:32.669280+00:00",
+      "last_checked": "2026-12-20T09:59:50.158493+00:00",
       "fetched_urls": [
         "https://isoft.kz/",
         "https://isoft-shop.kz/iiko-restaurant"
@@ -619,7 +582,7 @@
       "social": {
         "instagram": "https://www.instagram.com/choco.qr/"
       },
-      "last_checked": "2026-12-19T09:56:33.977333+00:00",
+      "last_checked": "2026-12-20T09:59:51.490509+00:00",
       "fetched_urls": [
         "https://digitalbusiness.kz/tag/choco-smart-restaurant/"
       ],
