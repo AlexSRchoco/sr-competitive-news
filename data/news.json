@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T11:24:45.243671+00:00",
+  "updated_at": "2026-12-26T10:52:29.045314+00:00",
   "lookback_days": 7,
-  "total": 0,
-  "by_competitor": {}
+  "total": 2,
+  "by_competitor": {
+    "Glovo": [
+      {
+        "title": "Курьеры Glovo и Uber устроили забастовку в Испании, требуя улучшения условий труда - BES.media",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGF4M1EwZW1UaGxjTVRnOTl4YW8yUFVRR0d0OGQxQWFELUY0SUhCcmZDanNQNVZnZkhGUGZoQ2tRSlp6cUw0dmllSl9UT2VGemhRMWZ4SmhYNFZEMG1UUHZna3FhLU53YzZ2bzF1VkJKNzJQbXlGd0h1b1Y4cWJnS0poZ01PRklPczhpajhWclJzb2NJT3o1OG5BcFM4S3Mwd3JQV2lpWDJ4dnF50gGrAUFVX3lxTE5HRFIzNlJPNFRYTUF1dmkzRDBSRHhCTmZZc0s0ZW1SMFhnMEN0NFFPVUxubzZUZU1nWVdMWExDeWh2Mm8zZ25KRVQzZklRcVV6TXU0MERPLVVVZEhZc1UtV1NZNk1CVlBGVld5c3dWRUI4dE02ZWZXc0N4MVZUSThjcmlleUlPakxLblpZZi1Cdm5LR0dLSEhxazMzaFNscjctOFFfZy1JdW1RVQ?oc=5",
+        "source": "BES.media",
+        "published": "2026-12-25T06:59:28+00:00"
+      }
+    ],
+    "MAXMA": [
+      {
+        "title": "Лучшие программы лояльности для бизнеса — 2027: рейтинг сервисов - Эвотор",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDRHcjZDZzdZTjB0U2trTmhyT3N1WjZ0QzY5RGpNYXB2eGVnOVpxRGNOVnQ0X1FDaXU0ekJPb2RUTUktUHBOYVU1dmRxU0Y5U2xBdGt6UjVXcTRkLUdBNmRoM214WVZuSzROUW1DaTFBSUhnQ3czWkRZWC1PQ1BfVTdIV010NXhZamMyMw?oc=5",
+        "source": "Эвотор",
+        "published": "2026-12-25T11:47:17+00:00"
+      }
+    ]
+  }
 }
