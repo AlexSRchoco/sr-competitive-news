@@ -1,6 +1,27 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "changes": [
+        "💰 ProBonus (Carbis): новая цена «1 000 рублей в месяц»",
+        "💰 ProBonus (Carbis): новая цена «2000 руб»",
+        "💰 ProBonus (Carbis): новая цена «4000 руб.»",
+        "💰 ProBonus (Carbis): новая цена «10 000 рублей»",
+        "💰 ProBonus (Carbis): новая цена «11 300руб.»",
+        "💰 ProBonus (Carbis): новая цена «22 500 руб.»",
+        "💰 ProBonus (Carbis): новая цена «40 000 руб.»",
+        "💰 ProBonus (Carbis): новая цена «400 000 рублей»",
+        "✨ ProBonus (Carbis): новая фича — Аналитика / Dashboard",
+        "✨ ProBonus (Carbis): новая фича — Telegram-бот",
+        "✨ ProBonus (Carbis): новая фича — Своё приложение",
+        "✨ ProBonus (Carbis): новая фича — Лояльность / CRM",
+        "🔌 ProBonus (Carbis): новая интеграция — r-keeper",
+        "💰 re:Kassa: новая цена «2 900 ₸»",
+        "❌ re:Kassa: цена «11 500 ₸\nв месяц» исчезла со страницы",
+        "❌ re:Kassa: цена «99 000 ₸» исчезла со страницы"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "changes": [
         "➖ iiko: убрали упоминание — Лояльность / CRM",
@@ -724,18 +745,6 @@
         "➖ ISOFT (KZ): убрали упоминание — Аналитика / Dashboard",
         "➖ ISOFT (KZ): убрали упоминание — Бронирование",
         "➖ ISOFT (KZ): убрали упоминание — Лояльность / CRM"
-      ]
-    },
-    {
-      "date": "2026-08-16",
-      "changes": [
-        "✨ Choice QR: новая фича — Бронирование",
-        "✨ Choice QR: новая фича — Аналитика / Dashboard",
-        "✨ Choice QR: новая фича — Лояльность / CRM",
-        "✨ Choice QR: новая фича — AI / ML",
-        "✨ Choice QR: новая фича — QR-оплата",
-        "🔌 Choice QR: новая интеграция — Apple Pay",
-        "🔌 Choice QR: новая интеграция — Google Pay"
       ]
     }
   ]
